@@ -1,0 +1,16 @@
+# pyrefly.toml — Konfigurasi Pyrefly Type Checker
+# Mengarahkan Pyrefly ke virtual environment (venv) proyek ini
+# sehingga semua library yang terinstall di venv dikenali.
+
+# Interpreter Python dari venv
+python_interpreter = "./venv/Scripts/python.exe"
+
+# Tambahkan root proyek ke search path agar import `core.*` dan `backend.*` dikenali
+search_path = ["."]
+
+# Abaikan folder venv dari analisis (tidak perlu di-type-check)
+exclude = [
+    "venv/**",
+    "**/__pycache__/**",
+    "**/*.pyc",
+]

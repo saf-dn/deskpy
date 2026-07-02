@@ -1,0 +1,29 @@
+# ── Client-side ──────────────────────────────
+customtkinter       # GUI framework (Floating Bar + Settings Window)
+pydantic==2.10.4
+pywin32==308
+psutil>=6.0.0
+pyperclip>=1.9.0
+pyautogui>=0.9.54
+pillow              # Image processing
+keyboard            # Global hotkey listener (Alt+Space, F9 PTT)
+sounddevice         # Audio recording untuk Voice Command
+scipy               # Digunakan sounddevice untuk WAV file
+SpeechRecognition   # Deteksi wake word (suara)
+PyAudio             # Mic input untuk SpeechRecognition
+pyttsx3             # Text-to-speech offline (Jarvis Voice)
+
+# ── Backend / AI Gateway ─────────────────────
+google-generativeai # Gemini 2.5 Flash API
+python-dotenv       # Load .env file (API keys)
+fastapi             # REST API server backend
+uvicorn[standard]   # ASGI server untuk FastAPI
+httpx               # HTTP client (client → server requests)
+python-multipart    # Dibutuhkan FastAPI untuk file upload (Voice endpoint)
+
+# ── Data Processing (Fase 2 - Advanced) ──────
+pandas              # Manipulasi data Excel/CSV
+openpyxl            # Baca/tulis file .xlsx
+python-docx         # Generate Microsoft Word documents
+python-pptx         # Generate Microsoft PowerPoint presentations
+PyMuPDF             # Ekstrak teks dari PDF (fitz)
